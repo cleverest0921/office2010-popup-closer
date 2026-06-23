@@ -1,0 +1,25 @@
+{
+  "pollIntervalMs": 800,
+  "rules": [
+    {
+      "name": "Close Office activation wizard",
+      "enabled": true,
+      "processNames": [
+        "MSACCESS",
+        "WINWORD",
+        "EXCEL",
+        "POWERPNT",
+        "VISIO",
+        "ONENOTE",
+        "OUTLOOK",
+        "INFOPATH",
+        "WINPROJ",
+        "MSPUB",
+        "GROOVE"
+      ],
+      "titleEquals": [
+        "Microsoft Office 激活向导"
+      ]
+    }
+  ]
+}
